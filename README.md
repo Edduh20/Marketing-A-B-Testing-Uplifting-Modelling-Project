@@ -71,6 +71,7 @@ Restrict ad targeting to the Persuadables segment (13.6% of users), where the ad
 │   ├── statistical_test/
 │   └── utils/                                           
 
+```
 
 ## How to Run
 
@@ -81,6 +82,10 @@ python -m src.pipeline.pipeline
 # Launch the dashboard
 streamlit run app/app.py
 ```
+
+
+
+
 
 ## Author
 Edwin Chacha
