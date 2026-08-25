@@ -18,8 +18,10 @@ def evaluate(uplift_model, X_test, y_test, treatment_test, output_path: str = "r
     logger.info(f"Uplift K Score:{uplift_k_score:.4f}" )
 
     qini_curve = plot_qini_curve(y_test, y_preds, treatment_test, perfect=True)
+    qini_curve.figure_.set_size_inches(12, 7)
     qini_curve.figure_.suptitle("Qini curve")
-    qini_curve.figure_.savefig(output_path)
+    qini_curve.figure_.tight_layout()
+    qini_curve.figure_.savefig(output_path, dpi=300, bbox_inches="tight")
     logger.info(f"Qini curve saved to {output_path}")
     return y_preds, qini_score, uplift_k_score
 
