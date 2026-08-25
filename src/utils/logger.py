@@ -10,4 +10,4 @@ logging.basicConfig(
     format="[%(asctime)s] %(levelname)s - %(name)s - %(message)s",
     level=logging.INFO,
 )
-logger = logging.getLogger("Marketing AB Testing & Uplifting Modelling")
+logger = logging.getLogger("Marketing AB Testing & Uplift Modelling")
