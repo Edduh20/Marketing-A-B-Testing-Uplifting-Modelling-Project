@@ -37,6 +37,8 @@ def segment_users(uplift_model, X_test, y_test, treatment_test):
     logger.info("Calculating business metrics...")
     segment_rates = business_df.groupby(["quadrant_segments", "treatment"])["converted"].mean().unstack()
     segment_rates.columns = ["psa_rate", "ad_rate"]
+    segment_rates["Segment sizes"] = counts
+    segment_rates["Segment percentages"] = percentages
     segment_rates["lift_ratio"] = segment_rates["ad_rate"] / segment_rates["psa_rate"]
     logger.info(f"Segment rates and lift ratios:\n{segment_rates}")
 
