@@ -1,0 +1,118 @@
+[2026-08-27 16:35:45,064] INFO - Marketing AB Testing & Uplift Modelling - Starting training pipeline...
+[2026-08-27 16:35:45,064] INFO - Marketing AB Testing & Uplift Modelling - Ingesting data from data/marketing_AB.csv
+[2026-08-27 16:35:45,628] INFO - Marketing AB Testing & Uplift Modelling - Loaded 588101 rows x 6 cols
+[2026-08-27 16:35:45,628] INFO - Marketing AB Testing & Uplift Modelling - Running data validation...
+[2026-08-27 16:35:45,707] INFO - Marketing AB Testing & Uplift Modelling - Null counts:
+user id          0
+test group       0
+converted        0
+total ads        0
+most ads day     0
+most ads hour    0
+dtype: int64
+[2026-08-27 16:35:45,913] INFO - Marketing AB Testing & Uplift Modelling - Duplicate rows:
+0
+[2026-08-27 16:35:45,980] INFO - Marketing AB Testing & Uplift Modelling - Test group sizes:
+test group
+ad     564577
+psa     23524
+Name: count, dtype: int64
+[2026-08-27 16:35:45,981] INFO - Marketing AB Testing & Uplift Modelling - Running statistical significance test...
+[2026-08-27 16:35:46,214] INFO - Marketing AB Testing & Uplift Modelling - Z-statistic: 7.3701, P-value: 0.000000
+[2026-08-27 16:35:46,214] INFO - Marketing AB Testing & Uplift Modelling - Result: statistically significant (reject null hypothesis)
+[2026-08-27 16:35:46,374] INFO - Marketing AB Testing & Uplift Modelling - Effect size: 0.0530
+[2026-08-27 16:35:46,376] INFO - Marketing AB Testing & Uplift Modelling - Power analysis: 1.0000
+[2026-08-27 16:35:46,376] INFO - Marketing AB Testing & Uplift Modelling - Starting transformation...
+[2026-08-27 16:35:46,590] INFO - Marketing AB Testing & Uplift Modelling - Building features...
+[2026-08-27 16:35:47,023] INFO - Marketing AB Testing & Uplift Modelling - Training model...
+[2026-08-27 16:36:47,251] INFO - Marketing AB Testing & Uplift Modelling - Evaluating uplift model...
+[2026-08-27 16:36:47,782] INFO - Marketing AB Testing & Uplift Modelling - Qini AUC Score: 0.1140
+[2026-08-27 16:36:47,821] INFO - Marketing AB Testing & Uplift Modelling - Uplift K Score:0.0215
+[2026-08-27 16:36:49,612] INFO - Marketing AB Testing & Uplift Modelling - Qini curve saved to reports/charts/qini_curve.png
+[2026-08-27 16:36:49,613] INFO - Marketing AB Testing & Uplift Modelling - Generating treatment/control predictions...
+[2026-08-27 16:36:49,925] INFO - Marketing AB Testing & Uplift Modelling - Treated median: 0.0065, Control median: 0.0035
+[2026-08-27 16:36:49,944] INFO - Marketing AB Testing & Uplift Modelling - Attaching segments to test data...
+[2026-08-27 16:36:50,207] INFO - Marketing AB Testing & Uplift Modelling - Segment sizes:
+quadrant_segments
+Sure Things      42877
+Lost Causes      42829
+Sleeping Dogs    15959
+Persuadables     15956
+Name: count, dtype: int64
+[2026-08-27 16:36:50,208] INFO - Marketing AB Testing & Uplift Modelling - Segment percentages:
+quadrant_segments
+Sure Things      36.45%
+Lost Causes      36.41%
+Sleeping Dogs    13.57%
+Persuadables     13.57%
+Name: count, dtype: object
+[2026-08-27 16:36:50,208] INFO - Marketing AB Testing & Uplift Modelling - Calculating business metrics...
+[2026-08-27 16:36:50,257] INFO - Marketing AB Testing & Uplift Modelling - Segment rates and lift ratios:
+                   psa_rate   ad_rate Segment sizes  lift_ratio
+quadrant_segments                                              
+Lost Causes        0.002801  0.003460        36.41%    1.235114
+Persuadables       0.010050  0.016733        13.57%    1.664920
+Sleeping Dogs      0.007886  0.004176        13.57%    0.529540
+Sure Things        0.040853  0.058876        36.45%    1.441191
+[2026-08-27 16:36:50,270] INFO - Marketing AB Testing & Uplift Modelling - Overall lift: 1.4157 (ad=0.0256, psa=0.0181)
+[2026-08-27 16:36:50,280] INFO - Marketing AB Testing & Uplift Modelling - Persuadables represent 13.57% of users
+[2026-08-27 16:36:50,950] INFO - Marketing AB Testing & Uplift Modelling - Pipeline completed successfully
+[2026-08-27 16:38:01,405] INFO - Marketing AB Testing & Uplift Modelling - Starting training pipeline...
+[2026-08-27 16:38:01,405] INFO - Marketing AB Testing & Uplift Modelling - Ingesting data from data/marketing_AB.csv
+[2026-08-27 16:38:01,820] INFO - Marketing AB Testing & Uplift Modelling - Loaded 588101 rows x 6 cols
+[2026-08-27 16:38:01,820] INFO - Marketing AB Testing & Uplift Modelling - Running data validation...
+[2026-08-27 16:38:01,898] INFO - Marketing AB Testing & Uplift Modelling - Null counts:
+user id          0
+test group       0
+converted        0
+total ads        0
+most ads day     0
+most ads hour    0
+dtype: int64
+[2026-08-27 16:38:02,110] INFO - Marketing AB Testing & Uplift Modelling - Duplicate rows:
+0
+[2026-08-27 16:38:02,165] INFO - Marketing AB Testing & Uplift Modelling - Test group sizes:
+test group
+ad     564577
+psa     23524
+Name: count, dtype: int64
+[2026-08-27 16:38:02,166] INFO - Marketing AB Testing & Uplift Modelling - Running statistical significance test...
+[2026-08-27 16:38:02,309] INFO - Marketing AB Testing & Uplift Modelling - Z-statistic: 7.3701, P-value: 0.000000
+[2026-08-27 16:38:02,309] INFO - Marketing AB Testing & Uplift Modelling - Result: statistically significant (reject null hypothesis)
+[2026-08-27 16:38:02,436] INFO - Marketing AB Testing & Uplift Modelling - Effect size: 0.0530
+[2026-08-27 16:38:02,437] INFO - Marketing AB Testing & Uplift Modelling - Power analysis: 1.0000
+[2026-08-27 16:38:02,437] INFO - Marketing AB Testing & Uplift Modelling - Starting transformation...
+[2026-08-27 16:38:02,637] INFO - Marketing AB Testing & Uplift Modelling - Building features...
+[2026-08-27 16:38:02,944] INFO - Marketing AB Testing & Uplift Modelling - Training model...
+[2026-08-27 16:38:19,371] INFO - Marketing AB Testing & Uplift Modelling - Evaluating uplift model...
+[2026-08-27 16:38:19,910] INFO - Marketing AB Testing & Uplift Modelling - Qini AUC Score: 0.1140
+[2026-08-27 16:38:19,943] INFO - Marketing AB Testing & Uplift Modelling - Uplift K Score:0.0215
+[2026-08-27 16:38:21,941] INFO - Marketing AB Testing & Uplift Modelling - Qini curve saved to reports/charts/qini_curve.png
+[2026-08-27 16:38:21,941] INFO - Marketing AB Testing & Uplift Modelling - Generating treatment/control predictions...
+[2026-08-27 16:38:22,263] INFO - Marketing AB Testing & Uplift Modelling - Treated median: 0.0065, Control median: 0.0035
+[2026-08-27 16:38:22,278] INFO - Marketing AB Testing & Uplift Modelling - Attaching segments to test data...
+[2026-08-27 16:38:22,659] INFO - Marketing AB Testing & Uplift Modelling - Segment sizes:
+quadrant_segments
+Sure Things      42877
+Lost Causes      42829
+Sleeping Dogs    15959
+Persuadables     15956
+Name: count, dtype: int64
+[2026-08-27 16:38:22,660] INFO - Marketing AB Testing & Uplift Modelling - Segment percentages:
+quadrant_segments
+Sure Things      36.45%
+Lost Causes      36.41%
+Sleeping Dogs    13.57%
+Persuadables     13.57%
+Name: count, dtype: object
+[2026-08-27 16:38:22,660] INFO - Marketing AB Testing & Uplift Modelling - Calculating business metrics...
+[2026-08-27 16:38:22,704] INFO - Marketing AB Testing & Uplift Modelling - Segment rates and lift ratios:
+                   psa_rate   ad_rate  Segment sizes Segment percentages  lift_ratio
+quadrant_segments                                                                   
+Lost Causes        0.002801  0.003460          42829              36.41%    1.235114
+Persuadables       0.010050  0.016733          15956              13.57%    1.664920
+Sleeping Dogs      0.007886  0.004176          15959              13.57%    0.529540
+Sure Things        0.040853  0.058876          42877              36.45%    1.441191
+[2026-08-27 16:38:22,717] INFO - Marketing AB Testing & Uplift Modelling - Overall lift: 1.4157 (ad=0.0256, psa=0.0181)
+[2026-08-27 16:38:22,728] INFO - Marketing AB Testing & Uplift Modelling - Persuadables represent 13.57% of users
+[2026-08-27 16:38:23,524] INFO - Marketing AB Testing & Uplift Modelling - Pipeline completed successfully
