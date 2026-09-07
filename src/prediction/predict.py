@@ -52,4 +52,4 @@ def segment_users(uplift_model, X_test, y_test, treatment_test):
     pct_budget = np.divide(persuadable_count, total_users) * 100
     logger.info(f"Persuadables represent {pct_budget:.2f}% of users")
 
-    return business_df, segment_rates, overall_lift, pct_budget
+    return business_df, segment_rates, overall_lift, pct_budget, overall_ad_rate, overall_psa_rate
