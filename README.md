@@ -1,5 +1,7 @@
 # Marketing A/B Testing and Uplift Modeling
 
+🔗 **[View Live Dashboard](https://marketing-a-b-testing-uplifting-modelling-project.streamlit.app/)**
+
 ## Overview
 This project analyzes a marketing campaign experiment to determine whether the ad campaign significantly increased conversions, then goes further using uplift modeling to identify *which specific users* the ad actually influenced enabling a targeted, cost-efficient recommendation instead of blanket ad spend.
 
